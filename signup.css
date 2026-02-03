@@ -1,0 +1,141 @@
+/* --- Global Styles --- */
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #121212; /* Charcoal */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* --- The Main Container --- */
+.container {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+    border-top: 5px solid #e67e22; /* Grill Orange */
+}
+
+/* --- Brand Logo --- */
+.logo {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #e67e22;
+    margin-bottom: 5px;
+}
+
+.logo span {
+    color: #e74c3c; /* Shawarma Red */
+}
+
+/* --- Signup Card Content --- */
+.signup-card h3 {
+    margin: 10px 0 5px;
+    font-size: 1.5rem;
+}
+
+.signup-card p {
+    color: #bdc3c7;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #333;
+    margin: 15px 0;
+}
+
+/* --- Form Elements --- */
+.row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.row input, .row select {
+    flex: 1;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 10px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background-color: #2c2c2c;
+    color: white;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+input:focus, select:focus {
+    border-color: #e67e22;
+    outline: none;
+    box-shadow: 0 0 5px rgba(230, 126, 34, 0.5);
+}
+
+/* --- Birthday Section --- */
+.birthday-section {
+    text-align: left;
+    margin: 15px 0;
+}
+
+.birthday-section label {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #f39c12;
+    margin-bottom: 5px;
+    display: block;
+}
+
+/* --- Text & Links --- */
+.terms {
+    font-size: 11px;
+    color: #7f8c8d;
+    line-height: 1.4;
+    margin: 15px 0;
+}
+
+.already-account {
+    display: block;
+    margin-top: 15px;
+    color: #e67e22;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+.already-account:hover {
+    text-decoration: underline;
+}
+
+/* --- Buttons --- */
+.btn-signup, .btn-login {
+    width: 100%;
+    padding: 14px;
+    background-color: #27ae60; /* Fresh Green for Action */
+    background: linear-gradient(135deg, #27ae60 0%, #219150 100%);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: filter 0.2s;
+}
+
+.btn-signup:hover {
+    filter: brightness(1.1);
+}
+
+/* Specific styling for the login version of the button */
+.btn-login {
+    background: linear-gradient(135deg, #e67e22 0%, #d35400 100%);
+}
